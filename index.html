@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Swiper Portrait Text Editor</title>
+
+  <link rel="stylesheet" href="https://unpkg.com/swiper@9/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+<main class="app">
+  <h1 class="sr-only">Portrait Slider Text Editor</h1>
+
+  <section class="editor-topbar">
+    <div class="controls-left">
+      <button id="addTextBtn" class="btn">Add Text</button>
+      <button id="deleteTextBtn" class="btn danger" title="Delete selected text">Delete Text</button>
+    </div>
+
+    <div class="controls-right">
+      <label>Font family
+        <select id="fontFamily">
+          <option value="Arial, sans-serif">Arial</option>
+          <option value="'Segoe UI', Tahoma, Geneva, Verdana, sans-serif">Segoe UI</option>
+          <option value="Georgia, serif">Georgia</option>
+          <option value="'Courier New', monospace">Courier New</option>
+          <option value="'Poppins', sans-serif">Poppins</option>
+        </select>
+      </label>
+
+      <label>Font size
+        <input id="fontSize" type="number" min="8" max="120" value="24" /> px
+      </label>
+
+      <label>Color
+        <input id="fontColor" type="color" value="#ffffff" />
+      </label>
+    </div>
+  </section>
+
+  <div class="swiper">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide">
+        <div class="image-frame" data-slide-index="0">
+          <img src="assets/portrait1.jpeg" alt="Portrait 1" />
+          <div class="texts-layer"></div>
+        </div>
+      </div>
+      <div class="swiper-slide">
+        <div class="image-frame" data-slide-index="1">
+          <img src="assets/portrait2.jpeg" alt="Portrait 2" />
+          <div class="texts-layer"></div>
+        </div>
+      </div>
+      <div class="swiper-slide">
+        <div class="image-frame" data-slide-index="2">
+          <img src="assets/portrait3.jpg" alt="Portrait 3" />
+          <div class="texts-layer"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="swiper-button-prev"></div>
+    <div class="swiper-button-next"></div>
+    <div class="swiper-pagination"></div>
+  </div>
+
+  <footer class="note">
+    Tip: Double-click a text to edit. Drag text and it will stay inside the image bounds.
+  </footer>
+</main>
+
+<script src="https://unpkg.com/swiper@9/swiper-bundle.min.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
